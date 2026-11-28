@@ -2,7 +2,7 @@
 
 A 208 x 208 mm, 2-layer backplane that holds nine [ULTiM8x8](https://github.com/wyolum/ultim8x8) APA102 tiles in a 3 x 3 grid (576 LEDs). The tiles bolt to it on M3 standoffs, and the standoffs carry 5 V, GND, clock and data. A Raspberry Pi Pico 2 W plugs into the back and drives the first tile directly.
 
-**Status: draft for review, simplified 2026-11-22. Not fabricated. Please do not order from this yet.**
+**Status: fabricated. Bare boards arrived and passed a continuity check on 2026-11-28 ([result](#bare-board-check-2026-11-28)). Not yet assembled or powered.**
 
 Anool, this README is meant to be everything you need. There are six things to check, each with a picture: the [review checklist](#review-checklist).
 
@@ -159,7 +159,7 @@ Please check:
 
 The [schematic](docs/2026-11-22_schematic.pdf) ([image](docs/2026-11-22_schematic.png)) has no wires: every pin carries a label, and pins with the same label are on the same net. I exported its netlist with `kicad-cli` and compared it with the board pin by pin: 232 connected pins, 24 nets, no differences. Opening it in KiCad gives one library warning per symbol, because the symbols exist only inside the sheet.
 
-`fab/` has Gerbers and drill files (also zipped), a BOM, a position file and an IPC-D-356 netlist, so you can look at the board in a Gerber viewer. The "do not order" at the top still stands.
+`fab/` has Gerbers and drill files (also zipped), a BOM, a position file and an IPC-D-356 netlist, so you can look at the board in a Gerber viewer. The boards were made from these files.
 
 ## Files
 
@@ -187,10 +187,24 @@ python3 2026-11-21_export_fab.py
 
 The script saves the pours unfilled, because filling zones from KiCad 10's Python crashes without a GUI. The `drc --refill-zones --save-board` step fills them.
 
+## Bare-board check, 2026-11-28
+
+Boards as received, no parts fitted, checked by Justin with a meter on continuity and one tile:
+
+| Check | Result |
+|---|---|
+| Any 5V pad to any GND pad | open, no short between the pours |
+| 5V on T0 to 5V on T8, and GND to GND | continuous |
+| T0 clock out to T1 clock in, T0 data out to T1 data in | continuous |
+| Tile set on its four pads, at a corner position and a middle-row position | holes line up |
+
+Not checked yet: the other seven chain links, the Pico pins to T0, the fuse holder in its 2.0 mm holes, and anything that needs parts or power.
+
 ## Things that are not done
 
+- The board has not been assembled or powered.
+
 - The schematic is derived from the board. Nobody has drawn the circuit independently.
-- The Gerbers have not been through a fab's checker.
 - The enclosure is being redesigned around this board and has not been checked against it in 3D.
 
 ## License
