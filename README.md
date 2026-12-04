@@ -204,7 +204,7 @@ Not checked yet: the other seven chain links, the Pico pins to T0, the fuse hold
 
 One board is assembled with nine tiles and a Pico 2, and runs LED patterns behind an engraved acrylic pane. These are pictures of the 3D model of that box, not photos. The engraving is left out.
 
-Back to front: the carrier with the Pico on its back, tiles on 10 mm posts, a 3 mm diffuser on 20 mm standoffs, then a 6 mm clear pane on another 20 mm. Two printed rings close the sides. The back is open, and a printed bracket holds the barrel jack. The box is 208 x 208 mm and 51 mm deep from the carrier's back to the pane's front.
+Back to front: the carrier with the Pico on its back, tiles on 10 mm posts, a 3 mm diffuser on 20 mm standoffs, then a 6 mm clear pane on another 20 mm. A printed ring closes the sides between the carrier and the diffuser; the gap between the diffuser and the pane is left open. The back is open too, and a printed bracket holds the barrel jack. The box is 208 x 208 mm and 51 mm deep from the carrier's back to the pane's front.
 
 ![Light box from the front](docs/2026-12-04_light_box_front.png)
 
