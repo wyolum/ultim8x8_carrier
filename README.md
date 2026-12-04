@@ -2,7 +2,7 @@
 
 A 208 x 208 mm, 2-layer backplane that holds nine [ULTiM8x8](https://github.com/wyolum/ultim8x8) APA102 tiles in a 3 x 3 grid (576 LEDs). The tiles bolt to it on M3 standoffs, and the standoffs carry 5 V, GND, clock and data. A Raspberry Pi Pico 2 W plugs into the back and drives the first tile directly.
 
-**Status: fabricated. Bare boards arrived and passed a continuity check on 2026-11-28 ([result](#bare-board-check-2026-11-28)). Not yet assembled or powered.**
+**Status: fabricated and in use. Bare boards passed a continuity check on 2026-11-28 ([result](#bare-board-check-2026-11-28)). One board is assembled with nine tiles and runs in a [light box](#first-build-a-light-box-2026-12-04).**
 
 Anool, this README is meant to be everything you need. There are six things to check, each with a picture: the [review checklist](#review-checklist).
 
@@ -200,9 +200,21 @@ Boards as received, no parts fitted, checked by Justin with a meter on continuit
 
 Not checked yet: the other seven chain links, the Pico pins to T0, the fuse holder in its 2.0 mm holes, and anything that needs parts or power.
 
-## Things that are not done
+## First build: a light box, 2026-12-04
 
-- The board has not been assembled or powered.
+One board is assembled with nine tiles and a Pico 2, and runs LED patterns behind an engraved acrylic pane. These are pictures of the 3D model of that box, not photos. The engraving is left out.
+
+Back to front: the carrier with the Pico on its back, tiles on 10 mm posts, a 3 mm diffuser on 20 mm standoffs, then a 6 mm clear pane on another 20 mm. Two printed rings close the sides. The back is open, and a printed bracket holds the barrel jack. The box is 208 x 208 mm and 51 mm deep from the carrier's back to the pane's front.
+
+![Light box from the front](docs/2026-12-04_light_box_front.png)
+
+![Light box from the back: carrier, Pico and jack bracket](docs/2026-12-04_light_box_back.png)
+
+![Light box from the side](docs/2026-12-04_light_box_side.png)
+
+![Light box with the layers pulled apart](docs/2026-12-04_light_box_exploded.png)
+
+## Things that are not done
 
 - The schematic is derived from the board. Nobody has drawn the circuit independently.
 - The enclosure is being redesigned around this board and has not been checked against it in 3D.
